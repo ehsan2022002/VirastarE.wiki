@@ -13,7 +13,7 @@ Windows 10 (64bit)<br>
 نیازهای سیستمی ویراستاری به شرح زیر است
 <br>
 Microsoft office word 2013 - 2019 <br>
-.Net Framework 4.6 <br>
+Microsoft .Net Framework 4.6 <br>
 Windows 7-10 (32-64 bit) 
 
 
