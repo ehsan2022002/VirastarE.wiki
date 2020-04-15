@@ -5,9 +5,9 @@
 ویراستاری یک افزونه مایکروسافت ورد است و که ویرایش املایی و انشایی و خلاصه سازی متن را انجام میدهد
 <br>
 ویراستاری بر روی سیستمهای زیر کاملا تست شده و قابل اجرا است<br>
-Microsoft office word 2019 <br>
-Microsoft office word 2016 <br>
-Windows 10 (64bit)<br>
+Microsoft office word 2019 (32bit) <br>
+Microsoft office word 2016 (32bit) <br>
+Windows 10 (32bit) <br>
 
 <br><br>
 نیازهای سیستمی ویراستاری به شرح زیر است
