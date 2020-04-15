@@ -10,7 +10,7 @@ Microsoft office word 2016 (32bit) <br>
 Windows 10 (32bit) <br>
 Windows 7 (32bit) <br>
 <br>
-نسخه 64 بیت در حال سخت میباشد
+نسخه 64 بیت در حال ساخت میباشد
 
 
 
