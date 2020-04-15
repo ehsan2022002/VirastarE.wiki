@@ -8,7 +8,7 @@
 Microsoft office word 2019 (32bit) <br>
 Microsoft office word 2016 (32bit) <br>
 Windows 10 (32bit) <br>
-
+Windows 7 (32bit) <br>
 <br><br>
 نیازهای سیستمی ویراستاری به شرح زیر است
 <br>
