@@ -6,12 +6,12 @@
 <br>
 
 ویراستاری بر روی سیستمهای زیر کاملا تست شده و قابل اجرا است<br>
-Microsoft office word 2019 (32bit) <br>
+Microsoft office word 2019 (32-64bit) <br>
 Microsoft office word 2016 (32bit) <br>
-Windows 10 (32bit) <br>
+Windows 10 (32-64bit) <br>
 Windows 7 (32bit)  Microsoft .NET Framework 4.6 <br>
 <br>
-نسخه 64 بیت در حال ساخت میباشد
+ابزارهای جدید به زودی اضافه میشود
 
 
 
