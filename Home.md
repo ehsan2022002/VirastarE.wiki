@@ -11,7 +11,6 @@ Microsoft office word 2016 (32bit) <br>
 Windows 10 (32-64bit) <br>
 Windows 7 (32bit)  Microsoft .NET Framework 4.6 <br>
 <br>
-ابزارهای جدید به زودی اضافه میشود
 
 
 
