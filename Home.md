@@ -11,7 +11,6 @@ Microsoft office word 2016 (32bit) <br>
 Windows 10 (32-64bit) <br>
 Windows 7 (32bit)  Microsoft .NET Framework 4.6 <br>
 <br>
-
 <br>
 [ویراستاری (افزونه افیس برای ورد) بخش اول](https://virgool.io/@ehsan2022002/%D9%88%DB%8C%D8%B1%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1%DB%8C-%D8%A7%D9%81%D8%B2%D9%88%D9%86%D9%87-%D8%A7%D9%81%DB%8C%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%88%D8%B1%D8%AF-%D8%A8%D8%AE%D8%B4-%D8%A7%D9%88%D9%84-jkbbzjrbuev0)
 
