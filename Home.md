@@ -9,8 +9,8 @@
 Microsoft office word 2019 (32-64bit) <br>
 Microsoft office word 2016 (32bit) <br>
 Windows 10 (32-64bit) <br>
-Windows 7 (32bit)  Microsoft .NET Framework 4.6 <br>
-<br>
+Windows 7 (32bit) with [Microsoft .NET Framework 4.6](https://dotnet.microsoft.com/download/dotnet-framework/net46)
+<br><br>
 برای نویسه خوان
 [ Microsoft Visual C++ Redistributable for Visual Studio 2015, 2017 and 2019](https://support.microsoft.com/en-ie/help/2977003/the-latest-supported-visual-c-downloads)
 مورد نیاز است
