@@ -6,6 +6,7 @@
 <br>
 
 ویراستاری بر روی سیستمهای زیر کاملا تست شده و قابل اجرا است<br>
+Microsoft office word 2021 (64bit) <br>
 Microsoft office word 2019 (32-64bit) <br>
 Microsoft office word 2016 (32bit) <br>
 Windows 10 (32-64bit) <br>
